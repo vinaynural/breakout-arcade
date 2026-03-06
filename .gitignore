@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+publish/
+*.zip
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
